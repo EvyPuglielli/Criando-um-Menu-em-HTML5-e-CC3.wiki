@@ -1,0 +1,1 @@
+__![Teste rodapé wiki](https://img.freepik.com/fotos-gratis/fundo-de-ficcao-cientifica-futurista-moderno_35913-2150.jpg?t=st=1658249112~exp=1658249712~hmac=73efea1174a7640c1523c321b4f806da9094a463f143de515ebf953ea36b66ea&w=740)__
